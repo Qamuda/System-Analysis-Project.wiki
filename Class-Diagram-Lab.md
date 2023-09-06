@@ -1,1 +1,1 @@
-![](Class_Diagram_Lab.jpg)
+![](https://github.com/Qamuda/System-Analysis-Project/blob/main/Class_Diagram_Lab.jpg)
