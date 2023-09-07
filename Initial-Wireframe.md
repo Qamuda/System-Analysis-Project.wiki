@@ -1,6 +1,7 @@
 <!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
+# This is an example of a design artifact for wireframes, class diagrams, and to be used for other artifacts.
 
 ***
 
@@ -9,7 +10,7 @@
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion](https://github.com/Qamuda/System-Analysis-Project/blob/main/Wireframe_Skecth_MillikinApp.png)
+![Wireframe for mobile app conversion](https://github.com/RequirementsEngineeringTemplate/System-Analysis-Project/blob/main/diagrams/wireframe_example.jpg)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
