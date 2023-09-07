@@ -1,4 +1,4 @@
-https://github.com/Qamuda/System-Analysis-Project/blob/main/Wireframe_Skecth_MillikinApp.png
+![](https://github.com/Qamuda/System-Analysis-Project/blob/main/Wireframe_Skecth_MillikinApp.png)
 
 ![](https://github.com/Qamuda/System-Analysis-Project/blob/7d909683e71ee216cf96b12860dd58dd163680c2/Class_Diagram_Lab.jpg)
 
