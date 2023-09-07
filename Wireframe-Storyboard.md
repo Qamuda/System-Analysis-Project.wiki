@@ -25,7 +25,7 @@ The essential overall function of the visit and campus maps is to facilitate stu
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-All pages: Due to screen size limitations a major change for all pages was moving from a dropdown menu selector model to a side hamburger menu, furthermore we stuck it with multiple dropdown menus.
+All pages: Due to the shift in screen size, a major change for all pages was moving from a dropdown menu selector model to a side hamburger menu, however the dropdown menu concept was still used.
 
 If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
 
