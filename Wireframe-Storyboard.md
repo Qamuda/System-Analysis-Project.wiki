@@ -1,7 +1,7 @@
 <!-- this is a comment: anything between a "not arrow" and "end arrow" don't show up but exist" -->
 <!-- Show how to build a heading and add the headers for the design -->
 <!-- the *** = add a horizontal line to split these up -->
-## This is an example of a design wireframe for the Millikin University website phone module.
+## This is an example of a design wireframe for the Millikin University website app.
 
 ***
 
@@ -15,7 +15,7 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
-The essential overall function of the visit and campus maps is to facilitate students to see an overview of the campus in its entirety to allow for planning better mobility around the campus.
+The essential overall function of the visit and campus maps is to help students in getting an overview of the campus in order to allow for better planning and mobility around the campus.
 1. Homepage - This is the launching Pad to other parts of website based on needs. We prioritized the important information's over the extras the website had. To the top left is a hamburger menu consisting of the six dropdown menus you would find at the top of Millikin's homepage.
 
 2. Hamburger Menu - After clicking the hamburger menu, you are provided with six different choices on where to navigate next. I want to direct your attention to the "visit" dropdown menu.
@@ -25,9 +25,11 @@ The essential overall function of the visit and campus maps is to facilitate stu
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-All pages: Due to the shift in screen size, a major change for all pages was moving from a dropdown menu selector model to a side hamburger menu, however the dropdown menu concept was still used.
+All pages: Due to the shift in screen size, a major change for all pages was moving from a dropdown menu selector model to a side hamburger menu, however the dropdown menu concept was still incorporated.
 
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
+The Homepage: Major change was converting important information's to dropdown menus. If I may direct your attention to the top left of the wireframe, you can see that we also converted the multiple other important directories into a hamburger menu.
+
+Parking Map: Major change with this was converting the pdf it used to be to a jpg image instead. As this will facilitate the use as a mobile app.
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
