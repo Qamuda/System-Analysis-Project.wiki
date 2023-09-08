@@ -33,14 +33,14 @@ Parking Map: Major change with this was converting the pdf it used to be to a jp
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
-## Items removed from the homepage
-Here we list any items removed due to space restrictions and why they were ("not an essential function")
+## Pages with items added or removed
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
-1. 3 of the 5 "apply now" buttons
-    * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+1. Homepage
+    * Due to the shift in screen size, we minimized the overall imagery the page had and only kept the important directories.
+2. Campus Maps
+    * In order to go back, a button was added to the top of the screen on both the campus and the parking map.
+    * Considering adding a link to the original pdf for the parking map.
 
 No other items were removed from the initial mockup.
 
